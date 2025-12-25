@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>erp syestem</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- daisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <!-- <div class="div-conatiner ">
+        <h1 class="text-3xl font-bold">ERP System</h1>
+        <div class="button-div">
+            <button class="btn-signup">Sign Up</button>
+            <button id="login" class="btn-login">Login</button>
+        </div>
+
+    </div> -->
+
+    <!-- phone mockup -->
+
+    <div class="main flex justify-center">
+        <div class="mockup-phone  ">
+            <div class="mockup-phone-camera"></div>
+            <div class="mockup-phone-display text-white grid place-content-center bg-neutral-900">
+                <div id="div-conatiner" class="div-conatiner ">
+                    <h1 class="text-3xl font-bold">ERP System</h1>
+                    <!-- button -->
+                    <div class="button-div">
+                        <button id="signup-btn" class="btn-signup hidden">Sign Up</button>
+                        <button id="login" class="btn-login">Login</button>
+                    </div>
+                    <!-- button -->
+
+                    <!-- signup button start -->
+                     <div id="signup-form" class="hero bg-base-200 min-h-screen hidden">
+                        <div class="hero-content flex-col lg:flex-row-reverse">
+                            
+                            <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                                <div class="card-body">
+                                    <fieldset class="fieldset">
+                                        <label class="label">Email or Phone Number</label>
+                                        <input id="phone-number" type="number, email" class="input" placeholder="Email or Phone Number" />
+                                        <label class="label">Password</label>
+                                        <input id="password" type="password" class="input" placeholder="Password" />
+                                        <div><a class="link link-hover">Forgot password?</a></div>
+                                        <button id="btnSignUp" class="btn btn-neutral mt-4">Sign Up</button>
+                                    </fieldset>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- signup button end -->
+
+                    <!-- login button start -->
+                    <div id="login-form" class="hero bg-base-200 min-h-screen hidden">
+                        <div class="hero-content flex-col lg:flex-row-reverse">
+                            
+                            <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                                <div class="card-body">
+                                    <fieldset class="fieldset">
+                                        <label class="label">Email</label>
+                                        <input id="phone-field" type="email" class="input" placeholder="Email or Phone Number" />
+                                        <label class="label">Password</label>
+                                        <input id="password-field" type="password" class="input" placeholder="Password" />
+                                        <div><a class="link link-hover">Forgot password?</a></div>
+                                        <button id="loginBtn" class="btn btn-neutral mt-4">Login</button>
+                                    </fieldset>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- login button end -->
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <script src="/app.js"></script>
+</body>
+
+</html>
